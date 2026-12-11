@@ -6,15 +6,15 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=2CB5E8&center=true&vCenter=true&width=600&lines=%C3%89tudiant+en+BTS+SIO+%E2%80%94+option+SLAM;Applis+web+en+Kotlin+%2B+Spring+Boot;Chatbot+IA+avec+Mistral+et+Gemini;Toujours+en+train+d'apprendre+%F0%9F%9A%80" alt="Typing SVG" />
 </a>
 
-<img src="https://komarev.com/ghpvc/?username=ABDELAZIZ-Raken&label=Visites&color=7f5af0&style=flat" alt="visites" />
-
 </div>
+
+Étudiant en **BTS SIO (option SLAM)**, je code surtout pour comprendre comment les choses marchent de l'intérieur : l'API cachée derrière un site, un fichier MIDI qu'on transforme en jeu, ou des IA qu'on fait débattre entre elles. En ce moment, c'est **Python** qui prend toute la place.
+
+Quand je ne code pas, je regarde des animes. **Death Note** et **Code Geass** restent mes préférés (j'ai un faible pour les plans qui ont dix coups d'avance).
 
 ---
 
 ## 👋 À propos de moi
-
-<img align="right" src="assets/langages.svg" height="210" alt="Langages les plus utilisés" />
 
 ```python
 def a_propos():
@@ -23,12 +23,11 @@ def a_propos():
     langages   = ["Python", "Kotlin", "PHP", "JavaScript"]
     frameworks = ["PySide6", "Spring Boot", "Thymeleaf"]
     passions   = ["🎌 Anime", "💻 Dev", "🤖 IA"]
+    animes     = ["Death Note", "Code Geass"]
     return "Toujours en train d'apprendre 🚀"
 
 print(a_propos())
 ```
-
-<br clear="both"/>
 
 ---
 
