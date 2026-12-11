@@ -39,7 +39,7 @@ print(a_propos())
 <td width="50%" valign="top">
 
 ### 🤖 [ChatBot](https://github.com/ABDELAZIZ-Raken/ChatBot)
-Chatbot web connecté aux API **Mistral** et **Gemini**, avec choix du modèle d'IA et authentification.
+Chatbot web multi-IA (**Mistral** et **Gemini**) : choix du modèle, historique des conversations, comptes utilisateurs sécurisés et base de données.
 
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
