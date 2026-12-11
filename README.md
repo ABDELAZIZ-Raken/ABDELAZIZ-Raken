@@ -3,7 +3,7 @@
 <img src="assets/banner.svg" alt="Raken ABDELAZIZ — Développeur" width="100%" />
 
 <a href="https://github.com/ABDELAZIZ-Raken">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=2CB5E8&center=true&vCenter=true&width=600&lines=%C3%89tudiant+en+BTS+SIO+%E2%80%94+option+SLAM;Python+%C2%B7+Kotlin+%C2%B7+Spring+Boot;Bot+Discord+%26+web+scraping+en+Python;Chatbot+multi-IA+%3A+Mistral+%2B+Gemini" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=D00000&center=true&vCenter=true&width=600&lines=%C3%89tudiant+en+BTS+SIO+%E2%80%94+option+SLAM;Python+%C2%B7+Kotlin+%C2%B7+Spring+Boot;Bot+Discord+%26+web+scraping+en+Python;Chatbot+multi-IA+%3A+Mistral+%2B+Gemini" alt="Typing SVG" />
 </a>
 
 </div>
@@ -115,8 +115,8 @@ Site vitrine d'un hôtel, complété par une [gestion des salaires](https://gith
 
 <div align="center">
 
-<a href="https://abdelaziz-raken.github.io/portfolio-pelican-raken/"><img src="https://img.shields.io/badge/Mon_portfolio-7f5af0?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio" /></a>
-<a href="mailto:abdelazizraken@gmail.com"><img src="https://img.shields.io/badge/M'écrire-2cb5e8?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://abdelaziz-raken.github.io/portfolio-pelican-raken/"><img src="https://img.shields.io/badge/Mon_portfolio-d00000?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio" /></a>
+<a href="mailto:abdelazizraken@gmail.com"><img src="https://img.shields.io/badge/M'écrire-2b2b2b?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 
 </div>
 
@@ -124,6 +124,6 @@ Site vitrine d'un hôtel, complété par une [gestion des salaires](https://gith
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7f5af0,100:2cb5e8&height=110&section=footer&text=Merci%20de%20ta%20visite%20!&fontSize=22&fontColor=ffffff&fontAlignY=70" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1a1a,100:d00000&height=110&section=footer&text=Merci%20de%20ta%20visite%20!&fontSize=22&fontColor=ffffff&fontAlignY=70" width="100%" />
 
 </div>

@@ -1,23 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0d1117"/>
-      <stop offset="1" stop-color="#161b33"/>
-    </linearGradient>
-    <linearGradient id="txt" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#7f5af0"/>
-      <stop offset="0.5" stop-color="#2cb5e8"/>
-      <stop offset="1" stop-color="#7f5af0"/>
-      <animateTransform attributeName="gradientTransform" type="translate" from="-1 0" to="1 0" dur="6s" repeatCount="indefinite"/>
-    </linearGradient>
-    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
-      <stop offset="0" stop-color="#7f5af0" stop-opacity="0.35"/>
-      <stop offset="1" stop-color="#7f5af0" stop-opacity="0"/>
-    </radialGradient>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d0d0d"/><stop offset="1" stop-color="#141414"/></linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#d00000" stop-opacity="0.18"/><stop offset="1" stop-color="#d00000" stop-opacity="0"/></radialGradient>
     <style>
       .t{font-family:'Segoe UI',Ubuntu,'Helvetica Neue',sans-serif}
-      .dot{fill:#2cb5e8;opacity:.0;animation:tw 4s ease-in-out infinite}
-      @keyframes tw{0%,100%{opacity:0}50%{opacity:.8}}
       .float{animation:fl 6s ease-in-out infinite}
       @keyframes fl{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
       .cur{animation:bl 1s steps(1) infinite}
@@ -25,24 +11,16 @@
     </style>
   </defs>
   <rect width="1200" height="300" rx="18" fill="url(#bg)"/>
-  <circle cx="980" cy="150" r="220" fill="url(#glow)"/>
-  <circle cx="180" cy="60" r="160" fill="url(#glow)" opacity=".6"/>
-  <g>
-    <circle class="dot" cx="90" cy="250" r="2"/>
-    <circle class="dot" cx="320" cy="40" r="1.5" style="animation-delay:1s"/>
-    <circle class="dot" cx="560" cy="270" r="2" style="animation-delay:2s"/>
-    <circle class="dot" cx="760" cy="30" r="1.5" style="animation-delay:.5s"/>
-    <circle class="dot" cx="1140" cy="260" r="2" style="animation-delay:1.5s"/>
-    <circle class="dot" cx="1080" cy="50" r="1.5" style="animation-delay:3s"/>
-  </g>
-  <text x="80" y="110" class="t" font-size="26" fill="#8b949e">Bonjour, moi c'est</text>
-  <text x="80" y="180" class="t" font-size="72" font-weight="800" fill="url(#txt)">Raken ABDELAZIZ</text>
-  <text x="80" y="230" class="t" font-size="24" fill="#c9d1d9">Développeur Python · Kotlin · Spring Boot · PHP<tspan class="cur" fill="#2cb5e8"> _</tspan></text>
-  <g class="float" transform="translate(0,0)">
-    <rect x="900" y="80" width="220" height="140" rx="12" fill="#0d1117" stroke="#30363d"/>
+  <circle cx="1010" cy="150" r="230" fill="url(#glow)"/>
+  <text x="80" y="110" class="t" font-size="26" fill="#8c8c8c">Bonjour, moi c'est</text>
+  <text x="80" y="180" class="t" font-size="72" font-weight="800" fill="#f5f5f5">Raken <tspan fill="#d00000">ABDELAZIZ</tspan></text>
+  <rect x="82" y="196" width="90" height="4" rx="2" fill="#d00000"/>
+  <text x="80" y="240" class="t" font-size="24" fill="#bdbdbd">Développeur Python · Kotlin · Spring Boot · PHP<tspan class="cur" fill="#d00000"> _</tspan></text>
+  <g class="float">
+    <rect x="900" y="80" width="220" height="140" rx="12" fill="#0a0a0a" stroke="#2b2b2b"/>
     <circle cx="920" cy="100" r="5" fill="#ff5f56"/><circle cx="938" cy="100" r="5" fill="#ffbd2e"/><circle cx="956" cy="100" r="5" fill="#27c93f"/>
-    <text x="918" y="135" font-family="Consolas,monospace" font-size="14" fill="#7f5af0">fun <tspan fill="#2cb5e8">main</tspan><tspan fill="#c9d1d9">() {</tspan></text>
-    <text x="934" y="160" font-family="Consolas,monospace" font-size="14" fill="#c9d1d9">println(<tspan fill="#a5d6ff">"Hello"</tspan>)</text>
-    <text x="918" y="185" font-family="Consolas,monospace" font-size="14" fill="#c9d1d9">}</text>
+    <text x="918" y="135" font-family="Consolas,monospace" font-size="14" fill="#d00000">fun <tspan fill="#f5f5f5">main</tspan><tspan fill="#bdbdbd">() {</tspan></text>
+    <text x="934" y="160" font-family="Consolas,monospace" font-size="14" fill="#bdbdbd">println(<tspan fill="#9e9e9e">"Hello"</tspan>)</text>
+    <text x="918" y="185" font-family="Consolas,monospace" font-size="14" fill="#bdbdbd">}</text>
   </g>
 </svg>
