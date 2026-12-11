@@ -14,7 +14,9 @@
 
 ## 👋 À propos de moi
 
-<img align="right" src="assets/lelouch.gif" width="300" alt="Lelouch active son Geass" />
+<p align="center">
+  <img src="assets/lelouch.gif" width="420" alt="Lelouch active son Geass" />
+</p>
 
 ```python
 def a_propos():
@@ -28,8 +30,6 @@ def a_propos():
 
 print(a_propos())
 ```
-
-<br clear="both"/>
 
 ---
 
