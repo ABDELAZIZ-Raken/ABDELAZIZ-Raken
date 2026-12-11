@@ -3,7 +3,7 @@
 <img src="assets/banner.svg" alt="Raken ABDELAZIZ — Développeur" width="100%" />
 
 <a href="https://github.com/ABDELAZIZ-Raken">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=2CB5E8&center=true&vCenter=true&width=600&lines=%C3%89tudiant+en+BTS+SIO+%E2%80%94+option+SLAM;Applis+web+en+Kotlin+%2B+Spring+Boot;Chatbot+IA+avec+Mistral+et+Gemini;Toujours+en+train+d'apprendre+%F0%9F%9A%80" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=2CB5E8&center=true&vCenter=true&width=600&lines=%C3%89tudiant+en+BTS+SIO+%E2%80%94+option+SLAM;Python+%C2%B7+Kotlin+%C2%B7+Spring+Boot;Bot+Discord+%26+web+scraping+en+Python;Chatbot+multi-IA+%3A+Mistral+%2B+Gemini" alt="Typing SVG" />
 </a>
 
 </div>
@@ -15,7 +15,7 @@
 ## 👋 À propos de moi
 
 <p align="center">
-  <img src="assets/lelouch.gif" width="420" alt="Lelouch active son Geass" />
+  <img src="assets/lelouch.gif" width="340" alt="Lelouch active son Geass" />
 </p>
 
 ```python
@@ -24,12 +24,21 @@ def a_propos():
     formation  = "BTS SIO — SLAM"
     langages   = ["Python", "Kotlin", "PHP", "JavaScript"]
     frameworks = ["PySide6", "Spring Boot", "Thymeleaf"]
-    passions   = ["🎌 Anime", "💻 Dev", "🤖 IA"]
+    passions   = ["🎌 Anime", "🎮 Jeux vidéo", "⚽ Football", "💻 Dev", "🤖 IA"]
     animes     = ["Death Note", "Code Geass"]
     return "Toujours en train d'apprendre 🚀"
 
 print(a_propos())
 ```
+
+---
+
+## 🔭 En ce moment
+
+- 🤖 **Bot Discord** en Python : récupère des données via une API, les traite et les présente sur le serveur. Bientôt : connexion automatique au salon vocal à l'heure choisie par chaque utilisateur
+- 🕷️ **Web scraping avancé** : analyse des requêtes GET / POST d'un site pour retrouver l'API camouflée qu'il utilise sur toutes ses pages, puis l'interroger de façon ciblée
+- 🎹 **Jeu de piano** qui transforme un fichier `.midi` en niveau jouable, façon *Piano Tiles*
+- 🧠 **Conseil d'IA** : plusieurs IA qui échangent et débattent entre elles pour répondre ensemble à une question
 
 ---
 
@@ -99,15 +108,6 @@ Site vitrine d'un hôtel, complété par une [gestion des salaires](https://gith
 <img src="https://skillicons.dev/icons?i=git,github,idea,vscode,windows,linux&theme=dark" />
 
 </div>
-
----
-
-## 🔭 En ce moment
-
-- 🤖 **Bot Discord** en Python : récupère des données via une API, les traite et les présente sur le serveur. Bientôt : connexion automatique au salon vocal à l'heure choisie par chaque utilisateur
-- 🕷️ **Web scraping avancé** : analyse des requêtes GET / POST d'un site pour retrouver l'API camouflée qu'il utilise sur toutes ses pages, puis l'interroger de façon ciblée
-- 🎹 **Jeu de piano** qui transforme un fichier `.midi` en niveau jouable, façon *Piano Tiles*
-- 🧠 **Conseil d'IA** : plusieurs IA qui échangent et débattent entre elles pour répondre ensemble à une question
 
 ---
 
