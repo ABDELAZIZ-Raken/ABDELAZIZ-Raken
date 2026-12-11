@@ -3,7 +3,7 @@
 <img src="assets/banner.svg" alt="Raken ABDELAZIZ — Développeur" width="100%" />
 
 <a href="https://github.com/ABDELAZIZ-Raken">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=2CB5E8&center=true&vCenter=true&width=600&lines=%C3%89tudiant+en+BTS+SIO+%E2%80%94+option+SLAM;Applis+web+en+Kotlin+%2B+Spring+Boot;Chatbot+IA+avec+l'API+Mistral;Toujours+en+train+d'apprendre+%F0%9F%9A%80" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=2CB5E8&center=true&vCenter=true&width=600&lines=%C3%89tudiant+en+BTS+SIO+%E2%80%94+option+SLAM;Applis+web+en+Kotlin+%2B+Spring+Boot;Chatbot+IA+avec+Mistral+et+Gemini;Toujours+en+train+d'apprendre+%F0%9F%9A%80" alt="Typing SVG" />
 </a>
 
 <img src="https://komarev.com/ghpvc/?username=ABDELAZIZ-Raken&label=Visites&color=7f5af0&style=flat" alt="visites" />
@@ -39,11 +39,12 @@ print(a_propos())
 <td width="50%" valign="top">
 
 ### 🤖 [ChatBot](https://github.com/ABDELAZIZ-Raken/ChatBot)
-Chatbot web connecté à l'**API Mistral**, avec gestion des modèles d'IA et authentification.
+Chatbot web connecté aux API **Mistral** et **Gemini**, avec choix du modèle d'IA et authentification.
 
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
 ![Mistral AI](https://img.shields.io/badge/Mistral_AI-FA520F?style=flat-square&logo=mistralai&logoColor=white)
+![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
 
 </td>
 <td width="50%" valign="top">
