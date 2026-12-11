@@ -103,8 +103,8 @@ Site vitrine d'un hôtel, complété par une [gestion des salaires](https://gith
 
 ## 🔭 En ce moment
 
-- 🤖 **Bot Discord** en Python, connecté à une API
-- 🕷️ **Web scraping** : j'apprends à analyser les requêtes GET / POST des sites et à récupérer leurs données
+- 🤖 **Bot Discord** en Python : récupère des données via une API, les traite et les présente sur le serveur. Bientôt : connexion automatique au salon vocal à l'heure choisie par chaque utilisateur
+- 🕷️ **Web scraping avancé** : analyse des requêtes GET / POST d'un site pour retrouver l'API camouflée qu'il utilise sur toutes ses pages, puis l'interroger de façon ciblée
 - 🎹 **Jeu de piano** qui transforme un fichier `.midi` en niveau jouable, façon *Piano Tiles*
 - 🧠 **Conseil d'IA** : plusieurs IA qui échangent et débattent entre elles pour répondre ensemble à une question
 
