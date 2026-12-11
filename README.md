@@ -14,6 +14,8 @@
 
 ## 👋 À propos de moi
 
+<img align="right" src="assets/lelouch.gif" width="300" alt="Lelouch active son Geass" />
+
 ```python
 def a_propos():
     pseudo     = "ABDELAZIZ-Raken"
@@ -26,6 +28,8 @@ def a_propos():
 
 print(a_propos())
 ```
+
+<br clear="both"/>
 
 ---
 
