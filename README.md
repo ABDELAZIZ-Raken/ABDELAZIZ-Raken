@@ -10,8 +10,6 @@
 
 Étudiant en **BTS SIO (option SLAM)**, je code surtout pour comprendre comment les choses marchent de l'intérieur : l'API cachée derrière un site, un fichier MIDI qu'on transforme en jeu, ou des IA qu'on fait débattre entre elles. En ce moment, c'est **Python** qui prend tout mon temps.
 
-Quand je ne code pas, je regarde des animes. **Death Note** et **Code Geass** restent mes préférés (j'ai un faible pour les plans qui ont dix coups d'avance).
-
 ---
 
 ## 👋 À propos de moi
