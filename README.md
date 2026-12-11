@@ -16,14 +16,18 @@
 
 <img align="right" src="assets/langages.svg" height="210" alt="Langages les plus utilisés" />
 
-```kotlin
-data class Developpeur(
-    val pseudo: String = "ABDELAZIZ-Raken",
-    val formation: String = "BTS SIO — SLAM",
-    val langages: List<String> = listOf("Kotlin", "PHP", "Python", "JavaScript"),
-    val frameworks: List<String> = listOf("Spring Boot", "Thymeleaf", "PySide6"),
-    val passions: List<String> = listOf("🎌 Anime", "💻 Dev", "🤖 IA"),
-)
+```python
+from dataclasses import dataclass, field
+
+@dataclass
+class Developpeur:
+    pseudo: str = "ABDELAZIZ-Raken"
+    formation: str = "BTS SIO — SLAM"
+    langages: list[str] = field(default_factory=lambda: ["Python", "Kotlin", "PHP", "JavaScript"])
+    frameworks: list[str] = field(default_factory=lambda: ["PySide6", "Spring Boot", "Thymeleaf"])
+    passions: list[str] = field(default_factory=lambda: ["🎌 Anime", "💻 Dev", "🤖 IA"])
+
+moi = Developpeur()
 ```
 
 <br clear="both"/>
