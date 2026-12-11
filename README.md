@@ -14,7 +14,7 @@
 
 ## 👋 À propos de moi
 
-<img align="right" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ABDELAZIZ-Raken&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=7f5af0" height="165" alt="Langages les plus utilisés" />
+<img align="right" src="assets/langages.svg" height="210" alt="Langages les plus utilisés" />
 
 ```kotlin
 data class Developpeur(
@@ -102,7 +102,6 @@ Site vitrine d'un hôtel, complété par une [gestion des salaires](https://gith
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=ABDELAZIZ-Raken&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=7f5af0&icon_color=2cb5e8&rank_icon=github" height="170" alt="Stats GitHub" />
 <img src="https://streak-stats.demolab.com?user=ABDELAZIZ-Raken&theme=tokyonight&hide_border=true&background=0D1117&ring=7F5AF0&fire=2CB5E8&currStreakLabel=2CB5E8&locale=fr" height="170" alt="Série de contributions" />
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=ABDELAZIZ-Raken&theme=tokyo-night&hide_border=true&bg_color=0d1117&color=c9d1d9&line=7f5af0&point=2cb5e8&area=true" width="100%" alt="Graphique d'activité" />
