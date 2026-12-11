@@ -17,17 +17,15 @@
 <img align="right" src="assets/langages.svg" height="210" alt="Langages les plus utilisés" />
 
 ```python
-from dataclasses import dataclass, field
+def a_propos():
+    pseudo     = "ABDELAZIZ-Raken"
+    formation  = "BTS SIO — SLAM"
+    langages   = ["Python", "Kotlin", "PHP", "JavaScript"]
+    frameworks = ["PySide6", "Spring Boot", "Thymeleaf"]
+    passions   = ["🎌 Anime", "💻 Dev", "🤖 IA"]
+    return "Toujours en train d'apprendre 🚀"
 
-@dataclass
-class Developpeur:
-    pseudo: str = "ABDELAZIZ-Raken"
-    formation: str = "BTS SIO — SLAM"
-    langages: list[str] = field(default_factory=lambda: ["Python", "Kotlin", "PHP", "JavaScript"])
-    frameworks: list[str] = field(default_factory=lambda: ["PySide6", "Spring Boot", "Thymeleaf"])
-    passions: list[str] = field(default_factory=lambda: ["🎌 Anime", "💻 Dev", "🤖 IA"])
-
-moi = Developpeur()
+print(a_propos())
 ```
 
 <br clear="both"/>
