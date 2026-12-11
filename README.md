@@ -101,22 +101,6 @@ Site vitrine d'un hôtel, complété par une [gestion des salaires](https://gith
 
 ---
 
-## 📊 Statistiques
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=ABDELAZIZ-Raken&theme=tokyonight&hide_border=true&background=0D1117&ring=7F5AF0&fire=2CB5E8&currStreakLabel=2CB5E8&locale=fr" height="170" alt="Série de contributions" />
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ABDELAZIZ-Raken/ABDELAZIZ-Raken/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ABDELAZIZ-Raken/ABDELAZIZ-Raken/output/github-snake.svg" />
-  <img src="https://raw.githubusercontent.com/ABDELAZIZ-Raken/ABDELAZIZ-Raken/output/github-snake-dark.svg" width="100%" alt="Serpent qui mange mes contributions" />
-</picture>
-
-</div>
-
----
-
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7f5af0,100:2cb5e8&height=110&section=footer&text=Merci%20de%20ta%20visite%20!&fontSize=22&fontColor=ffffff&fontAlignY=70" width="100%" />
