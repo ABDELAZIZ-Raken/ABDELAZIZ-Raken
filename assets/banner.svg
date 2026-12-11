@@ -41,8 +41,8 @@
   <g class="float" transform="translate(0,0)">
     <rect x="900" y="80" width="220" height="140" rx="12" fill="#0d1117" stroke="#30363d"/>
     <circle cx="920" cy="100" r="5" fill="#ff5f56"/><circle cx="938" cy="100" r="5" fill="#ffbd2e"/><circle cx="956" cy="100" r="5" fill="#27c93f"/>
-    <text x="918" y="135" font-family="Consolas,monospace" font-size="14" fill="#7f5af0">def <tspan fill="#2cb5e8">main</tspan><tspan fill="#c9d1d9">():</tspan></text>
-    <text x="934" y="160" font-family="Consolas,monospace" font-size="14" fill="#c9d1d9">print(<tspan fill="#a5d6ff">"Hello"</tspan>)</text>
-    <text x="918" y="185" font-family="Consolas,monospace" font-size="14" fill="#c9d1d9">main()</text>
+    <text x="918" y="135" font-family="Consolas,monospace" font-size="14" fill="#7f5af0">fun <tspan fill="#2cb5e8">main</tspan><tspan fill="#c9d1d9">() {</tspan></text>
+    <text x="934" y="160" font-family="Consolas,monospace" font-size="14" fill="#c9d1d9">println(<tspan fill="#a5d6ff">"Hello"</tspan>)</text>
+    <text x="918" y="185" font-family="Consolas,monospace" font-size="14" fill="#c9d1d9">}</text>
   </g>
 </svg>
