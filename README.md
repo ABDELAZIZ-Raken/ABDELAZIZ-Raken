@@ -24,7 +24,7 @@ def a_propos():
     formation  = "BTS SIO — SLAM"
     langages   = ["Python", "Kotlin", "PHP", "JavaScript"]
     frameworks = ["PySide6", "Spring Boot", "Thymeleaf"]
-    passions   = ["🎌 Anime", "🎮 Jeux vidéo", "⚽ Football", "💻 Dev", "🤖 IA"]
+    passions   = ["💻 Dev", "🎮 Jeux vidéo", "🤖 IA", "🎌 Anime", "⚽ Football"]
     animes     = ["Death Note", "Code Geass"]
     return "Toujours en train d'apprendre 🚀"
 
