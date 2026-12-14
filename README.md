@@ -23,7 +23,7 @@ def a_propos():
     pseudo     = "ABDELAZIZ-Raken"
     formation  = "BTS SIO — SLAM"
     langages   = ["Python", "Kotlin", "PHP", "JavaScript"]
-    frameworks = ["PySide6", "Spring Boot", "Thymeleaf"]
+    frameworks = ["CustomTkinter", "PySide6", "Spring Boot"]
     passions   = ["💻 Dev", "🎮 Jeux vidéo", "🤖 IA", "🎌 Anime", "⚽ Football"]
     animes     = ["Death Note", "Code Geass"]
     return "Toujours en train d'apprendre 🚀"
@@ -48,6 +48,17 @@ print(a_propos())
 <tr>
 <td width="50%" valign="top">
 
+### 🎧 [NKR Converter](https://github.com/ABDELAZIZ-Raken/NKR-Converter)
+Appli de bureau qui convertit des liens **YouTube** (MP3 ou MP4 en meilleure qualité) et **Spotify** en fichiers, playlists comprises. Livrée en `.exe` Windows.
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![CustomTkinter](https://img.shields.io/badge/CustomTkinter-1f1f1f?style=flat-square)
+![yt-dlp](https://img.shields.io/badge/yt--dlp-FF0000?style=flat-square&logo=youtube&logoColor=white)
+![FFmpeg](https://img.shields.io/badge/FFmpeg-007808?style=flat-square&logo=ffmpeg&logoColor=white)
+
+</td>
+<td width="50%" valign="top">
+
 ### 🤖 [ChatBot](https://github.com/ABDELAZIZ-Raken/ChatBot)
 Chatbot web multi-IA (**Mistral** et **Gemini**) : choix du modèle, historique des conversations, comptes utilisateurs sécurisés et base de données.
 
@@ -57,6 +68,8 @@ Chatbot web multi-IA (**Mistral** et **Gemini**) : choix du modèle, historique 
 ![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### 🎌 [Anime Manager](https://github.com/ABDELAZIZ-Raken/anime-manager)
@@ -65,18 +78,6 @@ Appli de bureau pour gérer sa bibliothèque d'animes et de dessins animés, syn
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Qt](https://img.shields.io/badge/PySide6-41CD52?style=flat-square&logo=qt&logoColor=white)
 ![Jellyfin](https://img.shields.io/badge/Jellyfin-00A4DC?style=flat-square&logo=jellyfin&logoColor=white)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### ✅ [ToDoApp](https://github.com/ABDELAZIZ-Raken/Application_ToDoApp_pt2)
-Application de gestion de tâches en architecture MVC, avec base de données et sécurité.
-
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 
 </td>
 <td width="50%" valign="top">
