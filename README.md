@@ -44,19 +44,12 @@ print(a_propos())
 
 ## 🚀 Projets à la une
 
+<a href="https://github.com/ABDELAZIZ-Raken/NKR-Converter">
+  <img src="assets/nkr-card.svg" alt="NKR Converter : appli de bureau en Python qui convertit des liens YouTube et Spotify en MP3 ou MP4, playlists comprises, livrée en .exe Windows" width="100%" />
+</a>
+
 <table>
 <tr>
-<td width="50%" valign="top">
-
-### 🎧 [NKR Converter](https://github.com/ABDELAZIZ-Raken/NKR-Converter)
-Appli de bureau qui convertit des liens **YouTube** (MP3 ou MP4 en meilleure qualité) et **Spotify** en fichiers, playlists comprises. Livrée en `.exe` Windows.
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![CustomTkinter](https://img.shields.io/badge/CustomTkinter-1f1f1f?style=flat-square)
-![yt-dlp](https://img.shields.io/badge/yt--dlp-FF0000?style=flat-square&logo=youtube&logoColor=white)
-![FFmpeg](https://img.shields.io/badge/FFmpeg-007808?style=flat-square&logo=ffmpeg&logoColor=white)
-
-</td>
 <td width="50%" valign="top">
 
 ### 🤖 [ChatBot](https://github.com/ABDELAZIZ-Raken/ChatBot)
@@ -68,8 +61,6 @@ Chatbot web multi-IA (**Mistral** et **Gemini**) : choix du modèle, historique 
 ![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 ### 🎌 [Anime Manager](https://github.com/ABDELAZIZ-Raken/anime-manager)
@@ -80,6 +71,8 @@ Appli de bureau pour gérer sa bibliothèque d'animes et de dessins animés, syn
 ![Jellyfin](https://img.shields.io/badge/Jellyfin-00A4DC?style=flat-square&logo=jellyfin&logoColor=white)
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### 🏨 [Hôtel Chambord](https://github.com/ABDELAZIZ-Raken/Hotel-Chambord)
