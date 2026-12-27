@@ -10,8 +10,6 @@
 
 Étudiant en **BTS SIO (option SLAM)**, je code surtout pour comprendre comment les choses marchent de l'intérieur : l'API cachée derrière un site, un fichier MIDI qu'on transforme en jeu, ou des IA qu'on fait débattre entre elles. En ce moment, c'est **Python** qui prend tout mon temps.
 
----
-
 ## À propos de moi
 
 <p align="center">
@@ -30,16 +28,11 @@ def a_propos():
     }
 ```
 
----
-
 ## En ce moment
 
-- 🤖 **Bot Discord** en Python : récupère des données via une API, les traite et les présente sur le serveur. Bientôt : connexion automatique au salon vocal à l'heure choisie par chaque utilisateur
 - 🕷️ **Web scraping avancé** : analyse des requêtes GET / POST d'un site pour retrouver l'API camouflée qu'il utilise sur toutes ses pages, puis l'interroger de façon ciblée
 - 🎹 **Jeu de piano** qui transforme un fichier `.midi` en niveau jouable, façon *Piano Tiles*
 - 🧠 **Conseil d'IA** : plusieurs IA qui échangent et débattent entre elles pour répondre ensemble à une question
-
----
 
 ## Projets à la une
 
@@ -47,45 +40,12 @@ def a_propos():
   <img src="assets/nkr-card.svg" alt="NKR Converter : appli de bureau en Python qui convertit des liens YouTube et Spotify en MP3 ou MP4, playlists comprises, livrée en .exe Windows" width="100%" />
 </a>
 
-<table>
-<tr>
-<td width="50%" valign="top">
+<p align="center">
+  <a href="https://github.com/ABDELAZIZ-Raken/ChatBot"><img src="assets/chatbot-card.svg" width="415" alt="ChatBot : chat web en Kotlin et Spring Boot où l'on choisit son IA, Mistral ou Gemini, avec historique et comptes sécurisés" /></a>
+  <a href="https://github.com/ABDELAZIZ-Raken/anime-manager"><img src="assets/anime-card.svg" width="415" alt="Anime Manager : appli de bureau en Python et PySide6 pour gérer sa bibliothèque d'animes, synchronisée avec Jellyfin" /></a>
+</p>
 
-### [ChatBot](https://github.com/ABDELAZIZ-Raken/ChatBot)
-Chatbot web multi-IA (**Mistral** et **Gemini**) : choix du modèle, historique des conversations, comptes utilisateurs sécurisés et base de données.
-
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
-![Mistral AI](https://img.shields.io/badge/Mistral_AI-FA520F?style=flat-square&logo=mistralai&logoColor=white)
-![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
-
-</td>
-<td width="50%" valign="top">
-
-### [Anime Manager](https://github.com/ABDELAZIZ-Raken/anime-manager)
-Appli de bureau pour gérer sa bibliothèque d'animes et de dessins animés, synchronisée avec **Jellyfin**.
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Qt](https://img.shields.io/badge/PySide6-41CD52?style=flat-square&logo=qt&logoColor=white)
-![Jellyfin](https://img.shields.io/badge/Jellyfin-00A4DC?style=flat-square&logo=jellyfin&logoColor=white)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### [Hôtel Chambord](https://github.com/ABDELAZIZ-Raken/Hotel-Chambord)
-Site vitrine d'un hôtel, complété par une [gestion des salaires](https://github.com/ABDELAZIZ-Raken/chambord-salaires) en PHP.
-
-![HTML](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
-
-</td>
-</tr>
-</table>
-
----
+<img src="assets/bot-discord-card.svg" width="100%" alt="Bot Discord en Python, en cours de développement : récupère des données via une API, les traite et les présente sur le serveur. Bientôt : connexion au salon vocal à l'heure choisie par chacun" />
 
 ## Compétences
 
@@ -101,8 +61,6 @@ Site vitrine d'un hôtel, complété par une [gestion des salaires](https://gith
 <img src="https://skillicons.dev/icons?i=git,github,idea,vscode,windows,linux&theme=dark" />
 
 </div>
-
----
 
 ## Me retrouver
 
