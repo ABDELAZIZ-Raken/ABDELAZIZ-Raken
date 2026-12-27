@@ -27,12 +27,7 @@ def a_propos():
         "frameworks": ["CustomTkinter", "PySide6", "Spring Boot"],
         "passions": ["💻 Dev", "🎮 Jeux vidéo", "🤖 IA", "🎌 Anime", "⚽ Football"],
         "animes": ["Death Note", "Code Geass"],
-        "en_ce_moment": "un bot Discord et du web scraping",
     }
-
-
-for cle, valeur in a_propos().items():
-    print(f"{cle} : {valeur}")
 ```
 
 ---
