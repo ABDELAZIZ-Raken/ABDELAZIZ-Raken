@@ -12,7 +12,7 @@
 
 ---
 
-## 👋 À propos de moi
+## À propos de moi
 
 <p align="center">
   <img src="assets/lelouch.gif" width="340" alt="Lelouch active son Geass" />
@@ -20,20 +20,24 @@
 
 ```python
 def a_propos():
-    pseudo     = "ABDELAZIZ-Raken"
-    formation  = "BTS SIO — SLAM"
-    langages   = ["Python", "Kotlin", "PHP", "JavaScript"]
-    frameworks = ["CustomTkinter", "PySide6", "Spring Boot"]
-    passions   = ["💻 Dev", "🎮 Jeux vidéo", "🤖 IA", "🎌 Anime", "⚽ Football"]
-    animes     = ["Death Note", "Code Geass"]
-    return "Toujours en train d'apprendre 🚀"
+    return {
+        "pseudo": "ABDELAZIZ-Raken",
+        "formation": "BTS SIO — SLAM",
+        "langages": ["Python", "Kotlin", "PHP", "JavaScript"],
+        "frameworks": ["CustomTkinter", "PySide6", "Spring Boot"],
+        "passions": ["💻 Dev", "🎮 Jeux vidéo", "🤖 IA", "🎌 Anime", "⚽ Football"],
+        "animes": ["Death Note", "Code Geass"],
+        "en_ce_moment": "un bot Discord et du web scraping",
+    }
 
-print(a_propos())
+
+for cle, valeur in a_propos().items():
+    print(f"{cle} : {valeur}")
 ```
 
 ---
 
-## 🔭 En ce moment
+## En ce moment
 
 - 🤖 **Bot Discord** en Python : récupère des données via une API, les traite et les présente sur le serveur. Bientôt : connexion automatique au salon vocal à l'heure choisie par chaque utilisateur
 - 🕷️ **Web scraping avancé** : analyse des requêtes GET / POST d'un site pour retrouver l'API camouflée qu'il utilise sur toutes ses pages, puis l'interroger de façon ciblée
@@ -42,7 +46,7 @@ print(a_propos())
 
 ---
 
-## 🚀 Projets à la une
+## Projets à la une
 
 <a href="https://github.com/ABDELAZIZ-Raken/NKR-Converter">
   <img src="assets/nkr-card.svg" alt="NKR Converter : appli de bureau en Python qui convertit des liens YouTube et Spotify en MP3 ou MP4, playlists comprises, livrée en .exe Windows" width="100%" />
@@ -52,7 +56,7 @@ print(a_propos())
 <tr>
 <td width="50%" valign="top">
 
-### 🤖 [ChatBot](https://github.com/ABDELAZIZ-Raken/ChatBot)
+### [ChatBot](https://github.com/ABDELAZIZ-Raken/ChatBot)
 Chatbot web multi-IA (**Mistral** et **Gemini**) : choix du modèle, historique des conversations, comptes utilisateurs sécurisés et base de données.
 
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
@@ -63,7 +67,7 @@ Chatbot web multi-IA (**Mistral** et **Gemini**) : choix du modèle, historique 
 </td>
 <td width="50%" valign="top">
 
-### 🎌 [Anime Manager](https://github.com/ABDELAZIZ-Raken/anime-manager)
+### [Anime Manager](https://github.com/ABDELAZIZ-Raken/anime-manager)
 Appli de bureau pour gérer sa bibliothèque d'animes et de dessins animés, synchronisée avec **Jellyfin**.
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
@@ -75,7 +79,7 @@ Appli de bureau pour gérer sa bibliothèque d'animes et de dessins animés, syn
 <tr>
 <td width="50%" valign="top">
 
-### 🏨 [Hôtel Chambord](https://github.com/ABDELAZIZ-Raken/Hotel-Chambord)
+### [Hôtel Chambord](https://github.com/ABDELAZIZ-Raken/Hotel-Chambord)
 Site vitrine d'un hôtel, complété par une [gestion des salaires](https://github.com/ABDELAZIZ-Raken/chambord-salaires) en PHP.
 
 ![HTML](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
@@ -88,7 +92,7 @@ Site vitrine d'un hôtel, complété par une [gestion des salaires](https://gith
 
 ---
 
-## 🛠️ Compétences
+## Compétences
 
 <div align="center">
 
@@ -105,19 +109,11 @@ Site vitrine d'un hôtel, complété par une [gestion des salaires](https://gith
 
 ---
 
-## 📫 Me retrouver
+## Me retrouver
 
 <div align="center">
 
 <a href="https://abdelaziz-raken.github.io/portfolio-pelican-raken/"><img src="https://img.shields.io/badge/Mon_portfolio-d00000?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio" /></a>
 <a href="mailto:abdelazizraken@gmail.com"><img src="https://img.shields.io/badge/M'écrire-2b2b2b?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-
-</div>
-
----
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1a1a,100:d00000&height=110&section=footer&text=Merci%20de%20ta%20visite%20!&fontSize=22&fontColor=ffffff&fontAlignY=70" width="100%" />
 
 </div>
