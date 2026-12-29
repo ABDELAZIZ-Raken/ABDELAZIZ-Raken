@@ -35,7 +35,7 @@ def a_propos():
 
 ## Projets à la une
 
-<a href="https://github.com/ABDELAZIZ-Raken/T3-NKR">
+<a href="https://github.com/ABDELAZIZ-Raken/NKR-WorkGroup">
   <img src="assets/workgroup-card.svg" alt="NKR WorkGroup : appli Windows, fork non officiel de T3 Code, où Claude code pendant que ChatGPT et Gemini relisent" width="100%" />
 </a>
 
