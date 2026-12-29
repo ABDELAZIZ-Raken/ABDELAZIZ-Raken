@@ -32,9 +32,12 @@ def a_propos():
 
 - 🕷️ **Web scraping avancé** : analyse des requêtes GET / POST d'un site pour retrouver l'API camouflée qu'il utilise sur toutes ses pages, puis l'interroger de façon ciblée
 - 🎹 **Jeu de piano** qui transforme un fichier `.midi` en niveau jouable, façon *Piano Tiles*
-- 🧠 **Conseil d'IA** : plusieurs IA qui échangent et débattent entre elles pour répondre ensemble à une question
 
 ## Projets à la une
+
+<a href="https://github.com/ABDELAZIZ-Raken/T3-NKR">
+  <img src="assets/workgroup-card.svg" alt="NKR WorkGroup : appli Windows, fork non officiel de T3 Code, où Claude code pendant que ChatGPT et Gemini relisent" width="100%" />
+</a>
 
 <a href="https://github.com/ABDELAZIZ-Raken/NKR-Converter">
   <img src="assets/nkr-card.svg" alt="NKR Converter : appli de bureau en Python qui convertit des liens YouTube et Spotify en MP3 ou MP4, playlists comprises, livrée en .exe Windows" width="100%" />
