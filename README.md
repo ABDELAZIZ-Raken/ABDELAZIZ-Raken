@@ -35,20 +35,28 @@ def a_propos():
 
 ## Projets à la une
 
+<p>
 <a href="https://github.com/ABDELAZIZ-Raken/NKR-WorkGroup">
   <img src="assets/workgroup-card.svg" alt="NKR WorkGroup : appli Windows, fork non officiel de T3 Code, où Claude code pendant que ChatGPT et Gemini relisent" width="100%" />
 </a>
+</p>
 
+<p>
 <a href="https://github.com/ABDELAZIZ-Raken/NKR-Converter">
   <img src="assets/nkr-card.svg" alt="NKR Converter : appli de bureau en Python qui convertit des liens YouTube et Spotify en MP3 ou MP4, playlists comprises, livrée en .exe Windows" width="100%" />
 </a>
-
-<p align="center">
-  <a href="https://github.com/ABDELAZIZ-Raken/ChatBot"><img src="assets/chatbot-card.svg" width="415" alt="ChatBot : chat web en Kotlin et Spring Boot où l'on choisit son IA, Mistral ou Gemini, avec historique et comptes sécurisés" /></a>
-  <a href="https://github.com/ABDELAZIZ-Raken/anime-manager"><img src="assets/anime-card.svg" width="415" alt="Anime Manager : appli de bureau en Python et PySide6 pour gérer sa bibliothèque d'animes, synchronisée avec Jellyfin" /></a>
 </p>
 
-<img src="assets/bot-discord-card.svg" width="100%" alt="Bot Discord en Python, en cours de développement : récupère des données via une API, les traite et les présente sur le serveur. Bientôt : connexion au salon vocal à l'heure choisie par chacun" />
+<p>
+<a href="https://github.com/ABDELAZIZ-Raken/ChatBot">
+  <img src="assets/chatbot-card.svg" alt="Tunis'IA : chat web en Kotlin et Spring Boot où l'on choisit son IA, Mistral ou Gemini, avec des conversations enregistrées et privées" width="100%" />
+</a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/ABDELAZIZ-Raken/anime-manager"><img src="assets/anime-card.svg" width="415" alt="Anime Manager : appli de bureau en Python et PySide6 pour gérer sa bibliothèque d'animes, synchronisée avec Jellyfin" /></a>
+  <img src="assets/bot-discord-card.svg" width="415" alt="Bot Discord en Python, en cours de développement : récupère des données via une API et les présente sur le serveur. Bientôt : connexion au salon vocal à l'heure choisie" />
+</p>
 
 ## Compétences
 
