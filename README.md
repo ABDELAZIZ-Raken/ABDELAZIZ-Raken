@@ -53,9 +53,8 @@ def a_propos():
 </a>
 </p>
 
-<p align="center">
-  <a href="https://github.com/ABDELAZIZ-Raken/anime-manager"><img src="assets/anime-card.svg" width="415" alt="Anime Manager : appli de bureau en Python et PySide6 pour gérer sa bibliothèque d'animes, synchronisée avec Jellyfin" /></a>
-  <img src="assets/bot-discord-card.svg" width="415" alt="Bot Discord en Python, en cours de développement : récupère des données via une API et les présente sur le serveur. Bientôt : connexion au salon vocal à l'heure choisie" />
+<p>
+<img src="assets/bot-discord-card.svg" width="100%" alt="Bot Discord en Python, en cours de développement : récupère des données via une API, les traite et les présente sur le serveur. Bientôt : connexion au salon vocal à l'heure choisie par chacun" />
 </p>
 
 ## Compétences
