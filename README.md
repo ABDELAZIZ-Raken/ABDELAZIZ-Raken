@@ -54,7 +54,9 @@ def a_propos():
 </p>
 
 <p>
-<img src="assets/bot-discord-card.svg" width="100%" alt="Bot Discord en Python, en cours de développement : récupère des données via une API, les traite et les présente sur le serveur. Bientôt : connexion au salon vocal à l'heure choisie par chacun" />
+<a href="https://github.com/ABDELAZIZ-Raken/Bot-Discord">
+  <img src="assets/bot-discord-card.svg" alt="Bot Adhan : bot Discord en Python qui donne les horaires de prière et lance l'Adhan en vocal à l'heure exacte" width="100%" />
+</a>
 </p>
 
 ## Compétences
