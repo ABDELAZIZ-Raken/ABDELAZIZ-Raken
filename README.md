@@ -1,83 +1,56 @@
-<div align="center">
-
-<img src="assets/banner.svg" alt="Raken ABDELAZIZ — Développeur" width="100%" />
-
-<a href="https://github.com/ABDELAZIZ-Raken">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=D00000&center=true&vCenter=true&width=600&lines=%C3%89tudiant+en+BTS+SIO+%E2%80%94+option+SLAM;Python+%C2%B7+Kotlin+%C2%B7+Spring+Boot;Bot+Discord+%26+web+scraping+en+Python;Chatbot+multi-IA+%3A+Mistral+%2B+Gemini" alt="Typing SVG" />
-</a>
-
-</div>
-
-Étudiant en **BTS SIO (option SLAM)**, je code surtout pour comprendre comment les choses marchent de l'intérieur : l'API cachée derrière un site, un fichier MIDI qu'on transforme en jeu, ou des IA qu'on fait débattre entre elles. En ce moment, c'est **Python** qui prend tout mon temps.
-
-## À propos de moi
-
-<p align="center">
-  <img src="assets/lelouch.gif" width="340" alt="Lelouch active son Geass" />
+<p>
+  <img src="assets/banner.svg" alt="Raken ABDELAZIZ, étudiant en BTS SIO SLAM et développeur d'applications" width="100%" />
 </p>
 
-```python
-def a_propos():
-    return {
-        "pseudo": "ABDELAZIZ-Raken",
-        "formation": "BTS SIO — SLAM",
-        "langages": ["Python", "Kotlin", "PHP", "JavaScript"],
-        "frameworks": ["CustomTkinter", "PySide6", "Spring Boot"],
-        "passions": ["💻 Dev", "🎮 Jeux vidéo", "🤖 IA", "🎌 Anime", "⚽ Football"],
-        "animes": ["Death Note", "Code Geass"],
-    }
-```
+<img src="assets/lelouch.gif" align="right" width="28%" alt="Lelouch active son Geass" />
+
+Je développe surtout en **Python** et en **Kotlin**. J'aime comprendre comment marchent les applis que j'utilise, puis créer les miennes.
+
+En dehors du code, c'est jeux vidéo, foot et animes, surtout *Death Note* et *Code Geass*.
+
+<br clear="both" />
+
+## Mes projets
+
+<p align="center">
+  <a href="https://github.com/ABDELAZIZ-Raken/NKR-WorkGroup"><picture><source media="(max-width: 600px)" srcset="assets/workgroup-card-mobile.svg" /><img src="assets/workgroup-card.svg" width="100%" alt="NKR WorkGroup : appli Windows, fork non officiel de T3 Code, où Claude code pendant que ChatGPT et Gemini relisent" /></picture></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/ABDELAZIZ-Raken/NKR-Converter"><img src="assets/nkr-card.svg" width="412" alt="NKR Converter : appli de bureau en Python qui transforme un lien YouTube ou Spotify en MP3 ou MP4" /></a>
+  &nbsp;
+  <a href="https://github.com/ABDELAZIZ-Raken/ChatBot"><img src="assets/chatbot-card.svg" width="412" alt="Tunis'IA : chat web en Kotlin et Spring Boot où l'on choisit son IA, Mistral ou Gemini" /></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/ABDELAZIZ-Raken/Bot-Discord"><img src="assets/bot-discord-card.svg" width="412" alt="Bot Adhan : bot Discord en Python qui donne les horaires de prière et lance l'Adhan en vocal" /></a>
+  &nbsp;
+  <a href="https://github.com/ABDELAZIZ-Raken/Angebbat-Bot"><img src="assets/angebbat-card.svg" width="412" alt="Angébbat : bot Discord en Python qui sonne les cloches de l'Angélus et prévient avant chaque Chabbat" /></a>
+</p>
 
 ## En ce moment
 
-- 🕷️ **Web scraping avancé** : analyse des requêtes GET / POST d'un site pour retrouver l'API camouflée qu'il utilise sur toutes ses pages, puis l'interroger de façon ciblée
-- 🎹 **Jeu de piano** qui transforme un fichier `.midi` en niveau jouable, façon *Piano Tiles*
-
-## Projets à la une
-
-<p>
-<a href="https://github.com/ABDELAZIZ-Raken/NKR-WorkGroup">
-  <img src="assets/workgroup-card.svg" alt="NKR WorkGroup : appli Windows, fork non officiel de T3 Code, où Claude code pendant que ChatGPT et Gemini relisent" width="100%" />
-</a>
-</p>
-
-<p>
-<a href="https://github.com/ABDELAZIZ-Raken/NKR-Converter">
-  <img src="assets/nkr-card.svg" alt="NKR Converter : appli de bureau en Python qui convertit des liens YouTube et Spotify en MP3 ou MP4, playlists comprises, livrée en .exe Windows" width="100%" />
-</a>
-</p>
-
-<p>
-<a href="https://github.com/ABDELAZIZ-Raken/ChatBot">
-  <img src="assets/chatbot-card.svg" alt="Tunis'IA : chat web en Kotlin et Spring Boot où l'on choisit son IA, Mistral ou Gemini, avec des conversations enregistrées et privées" width="100%" />
-</a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/ABDELAZIZ-Raken/Bot-Discord"><img src="assets/bot-discord-card.svg" alt="Bot Adhan : bot Discord en Python qui donne les horaires de prière et lance l'Adhan en vocal" width="415" /></a>
-  <a href="https://github.com/ABDELAZIZ-Raken/Angebbat-Bot"><img src="assets/angebbat-card.svg" alt="Angébbat : bot Discord en Python qui sonne les cloches de l'Angélus et prévient avant chaque Chabbat" width="415" /></a>
-</p>
+- **Extraction de données** : j'étudie les requêtes d'un site pour retrouver l'API qu'il utilise.
+- **Piano MIDI** : un jeu de rythme qui crée ses niveaux à partir de fichiers `.midi`.
 
 ## Compétences
 
-<div align="center">
+**Langages**
 
-**Langages**<br/>
-<img src="https://skillicons.dev/icons?i=kotlin,java,php,python,js,html,css&theme=dark" />
+<p><img src="https://skillicons.dev/icons?i=python,kotlin,java,php,js,html,css&theme=dark" height="40" alt="Python, Kotlin, Java, PHP, JavaScript, HTML, CSS" /></p>
 
-**Frameworks & bases de données**<br/>
-<img src="https://skillicons.dev/icons?i=spring,qt,mysql,gradle&theme=dark" />
+**Frameworks et bases de données**
 
-**Outils**<br/>
-<img src="https://skillicons.dev/icons?i=git,github,idea,vscode,windows,linux&theme=dark" />
+<p><img src="https://skillicons.dev/icons?i=spring,qt,mysql,sqlite&theme=dark" height="40" alt="Spring Boot, Qt, MySQL, SQLite" /></p>
 
-</div>
+**Outils**
+
+<p><img src="https://skillicons.dev/icons?i=git,github,gradle,idea,vscode,linux&theme=dark" height="40" alt="Git, GitHub, Gradle, IntelliJ IDEA, VS Code, Linux" /></p>
 
 ## Me retrouver
 
-<div align="center">
-
-<a href="https://abdelaziz-raken.github.io/portfolio-pelican-raken/"><img src="https://img.shields.io/badge/Mon_portfolio-d00000?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio" /></a>
-<a href="mailto:abdelazizraken@gmail.com"><img src="https://img.shields.io/badge/M'écrire-2b2b2b?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-
-</div>
+<p align="center">
+  <a href="https://abdelaziz-raken.github.io/portfolio-pelican-raken/"><img src="assets/bouton-portfolio.svg" height="40" alt="Mon portfolio" /></a>
+  &nbsp;
+  <a href="mailto:abdelazizraken@gmail.com"><img src="assets/bouton-mail.svg" height="40" alt="M'écrire" /></a>
+</p>
