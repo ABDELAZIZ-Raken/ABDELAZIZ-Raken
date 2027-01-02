@@ -1,14 +1,10 @@
 <p>
-  <img src="assets/banniere-code.svg" alt="Raken ABDELAZIZ, étudiant en BTS SIO SLAM et développeur d'applications" width="100%" />
+  <img src="assets/banniere-lelouch.svg" alt="Raken ABDELAZIZ, étudiant en BTS SIO SLAM et développeur d'applications" width="100%" />
 </p>
 
-<img src="assets/lelouch.gif" align="right" width="28%" alt="Lelouch active son Geass" />
-
-Je développe surtout en **Python** et en **Kotlin**. J'aime comprendre comment marchent les applis que j'utilise, puis créer les miennes.
+Étudiant en **BTS SIO SLAM**, je développe surtout en **Python** et en **Kotlin**. J'aime comprendre comment marchent les applis que j'utilise, puis créer les miennes.
 
 En dehors du code, c'est jeux vidéo, foot et animes, surtout *Death Note* et *Code Geass*.
-
-<br clear="both" />
 
 ## Mes projets
 
