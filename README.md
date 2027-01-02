@@ -4,8 +4,6 @@
 
 Étudiant en **BTS SIO SLAM**, je développe surtout en **Python** et en **Kotlin**. J'aime comprendre comment marchent les applis que j'utilise, puis créer les miennes.
 
-En dehors du code, c'est jeux vidéo, foot et animes, surtout *Death Note* et *Code Geass*.
-
 ## Mes projets
 
 <p align="center">
