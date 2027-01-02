@@ -1,5 +1,5 @@
 <p>
-  <img src="assets/banniere-lelouch.svg" alt="Raken ABDELAZIZ, étudiant en BTS SIO SLAM et développeur d'applications" width="100%" />
+  <img src="assets/banniere-lelouch-2.svg" alt="Raken ABDELAZIZ, étudiant en BTS SIO SLAM et développeur d'applications" width="100%" />
 </p>
 
 Étudiant en **BTS SIO SLAM**, je développe surtout en **Python** et en **Kotlin**. J'aime comprendre comment marchent les applis que j'utilise, puis créer les miennes.
@@ -7,7 +7,7 @@
 ## Mes projets
 
 <p align="center">
-  <a href="https://github.com/ABDELAZIZ-Raken/NKR-WorkGroup"><picture><source media="(max-width: 600px)" srcset="assets/projet-workgroup-echecs-mobile.svg" /><img src="assets/projet-workgroup-echecs.svg" width="100%" alt="NKR WorkGroup : appli Windows, fork non officiel de T3 Code, où Claude code pendant que ChatGPT et Gemini relisent" /></picture></a>
+  <a href="https://github.com/ABDELAZIZ-Raken/NKR-WorkGroup"><picture><source media="(max-width: 600px)" srcset="assets/projet-workgroup-echecs-2-mobile.svg" /><img src="assets/projet-workgroup-echecs-2.svg" width="100%" alt="NKR WorkGroup : appli Windows, fork non officiel de T3 Code, où Claude code pendant que ChatGPT et Gemini relisent" /></picture></a>
 </p>
 
 <p align="center">
@@ -15,7 +15,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/ABDELAZIZ-Raken/ChatBot"><picture><source media="(max-width: 600px)" srcset="assets/projet-tunisia-mobile.svg" /><img src="assets/projet-tunisia.svg" width="100%" alt="Tunis'IA : chat web en Kotlin et Spring Boot où l'on choisit son IA, Mistral ou Gemini" /></picture></a>
+  <a href="https://github.com/ABDELAZIZ-Raken/ChatBot"><picture><source media="(max-width: 600px)" srcset="assets/projet-tunisia-2-mobile.svg" /><img src="assets/projet-tunisia-2.svg" width="100%" alt="Tunis'IA : chat web en Kotlin et Spring Boot où l'on choisit son IA, Mistral ou Gemini" /></picture></a>
 </p>
 
 <p align="center">
