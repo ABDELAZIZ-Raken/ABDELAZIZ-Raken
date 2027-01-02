@@ -17,7 +17,7 @@ En dehors du code, c'est jeux vidéo, foot et animes, surtout *Death Note* et *C
 </p>
 
 <p align="center">
-  <a href="https://github.com/ABDELAZIZ-Raken/NKR-Converter"><picture><source media="(max-width: 600px)" srcset="assets/projet-nkr-mobile.svg" /><img src="assets/projet-nkr.svg" width="100%" alt="NKR Converter : appli de bureau en Python qui transforme un lien YouTube ou Spotify en MP3 ou MP4" /></picture></a>
+  <a href="https://github.com/ABDELAZIZ-Raken/NKR-Converter"><picture><source media="(max-width: 600px)" srcset="assets/projet-converter-mobile.svg" /><img src="assets/projet-converter.svg" width="100%" alt="NKR Converter : appli de bureau en Python qui transforme un lien YouTube ou Spotify en MP3 ou MP4" /></picture></a>
 </p>
 
 <p align="center">
