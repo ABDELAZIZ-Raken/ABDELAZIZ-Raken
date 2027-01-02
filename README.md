@@ -1,5 +1,5 @@
 <p>
-  <img src="assets/banniere-nkr.svg" alt="Raken ABDELAZIZ, étudiant en BTS SIO SLAM et développeur d'applications" width="100%" />
+  <img src="assets/banniere-code.svg" alt="Raken ABDELAZIZ, étudiant en BTS SIO SLAM et développeur d'applications" width="100%" />
 </p>
 
 <img src="assets/lelouch.gif" align="right" width="28%" alt="Lelouch active son Geass" />
