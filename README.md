@@ -17,15 +17,16 @@ En dehors du code, c'est jeux vidéo, foot et animes, surtout *Death Note* et *C
 </p>
 
 <p align="center">
-  <a href="https://github.com/ABDELAZIZ-Raken/NKR-Converter"><img src="assets/nkr-card.svg" width="412" alt="NKR Converter : appli de bureau en Python qui transforme un lien YouTube ou Spotify en MP3 ou MP4" /></a>
-  &nbsp;
-  <a href="https://github.com/ABDELAZIZ-Raken/ChatBot"><img src="assets/chatbot-card.svg" width="412" alt="Tunis'IA : chat web en Kotlin et Spring Boot où l'on choisit son IA, Mistral ou Gemini" /></a>
+  <a href="https://github.com/ABDELAZIZ-Raken/NKR-Converter"><picture><source media="(max-width: 600px)" srcset="assets/nkr-card-mobile.svg" /><img src="assets/nkr-card.svg" width="100%" alt="NKR Converter : appli de bureau en Python qui transforme un lien YouTube ou Spotify en MP3 ou MP4" /></picture></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/ABDELAZIZ-Raken/Bot-Discord"><img src="assets/bot-discord-card.svg" width="412" alt="Bot Adhan : bot Discord en Python qui donne les horaires de prière et lance l'Adhan en vocal" /></a>
-  &nbsp;
-  <a href="https://github.com/ABDELAZIZ-Raken/Angebbat-Bot"><img src="assets/angebbat-card.svg" width="412" alt="Angébbat : bot Discord en Python qui sonne les cloches de l'Angélus et prévient avant chaque Chabbat" /></a>
+  <a href="https://github.com/ABDELAZIZ-Raken/ChatBot"><picture><source media="(max-width: 600px)" srcset="assets/chatbot-card-mobile.svg" /><img src="assets/chatbot-card.svg" width="100%" alt="Tunis'IA : chat web en Kotlin et Spring Boot où l'on choisit son IA, Mistral ou Gemini" /></picture></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/ABDELAZIZ-Raken/Bot-Discord"><img src="assets/bot-discord-card.svg" width="415" alt="Bot Adhan : bot Discord en Python qui donne les horaires de prière et lance l'Adhan en vocal" /></a>
+  <a href="https://github.com/ABDELAZIZ-Raken/Angebbat-Bot"><img src="assets/angebbat-card.svg" width="415" alt="Angébbat : bot Discord en Python qui sonne les cloches de l'Angélus et prévient avant chaque Chabbat" /></a>
 </p>
 
 ## En ce moment
