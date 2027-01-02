@@ -21,7 +21,7 @@ En dehors du code, c'est jeux vidéo, foot et animes, surtout *Death Note* et *C
 </p>
 
 <p align="center">
-  <a href="https://github.com/ABDELAZIZ-Raken/ChatBot"><picture><source media="(max-width: 600px)" srcset="assets/projet-chatbot-mobile.svg" /><img src="assets/projet-chatbot.svg" width="100%" alt="Tunis'IA : chat web en Kotlin et Spring Boot où l'on choisit son IA, Mistral ou Gemini" /></picture></a>
+  <a href="https://github.com/ABDELAZIZ-Raken/ChatBot"><picture><source media="(max-width: 600px)" srcset="assets/projet-tunisia-mobile.svg" /><img src="assets/projet-tunisia.svg" width="100%" alt="Tunis'IA : chat web en Kotlin et Spring Boot où l'on choisit son IA, Mistral ou Gemini" /></picture></a>
 </p>
 
 <p align="center">
