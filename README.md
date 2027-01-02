@@ -13,7 +13,7 @@ En dehors du code, c'est jeux vidéo, foot et animes, surtout *Death Note* et *C
 ## Mes projets
 
 <p align="center">
-  <a href="https://github.com/ABDELAZIZ-Raken/NKR-WorkGroup"><picture><source media="(max-width: 600px)" srcset="assets/projet-workgroup-mobile.svg" /><img src="assets/projet-workgroup.svg" width="100%" alt="NKR WorkGroup : appli Windows, fork non officiel de T3 Code, où Claude code pendant que ChatGPT et Gemini relisent" /></picture></a>
+  <a href="https://github.com/ABDELAZIZ-Raken/NKR-WorkGroup"><picture><source media="(max-width: 600px)" srcset="assets/projet-workgroup-echecs-mobile.svg" /><img src="assets/projet-workgroup-echecs.svg" width="100%" alt="NKR WorkGroup : appli Windows, fork non officiel de T3 Code, où Claude code pendant que ChatGPT et Gemini relisent" /></picture></a>
 </p>
 
 <p align="center">
