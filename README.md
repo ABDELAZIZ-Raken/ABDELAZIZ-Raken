@@ -1,5 +1,5 @@
 <p>
-  <img src="assets/banniere-lelouch-fluide.webp" alt="Raken ABDELAZIZ, étudiant en BTS SIO SLAM et développeur d'applications" width="100%" />
+  <img src="assets/banniere-lelouch-parle.webp" alt="Raken ABDELAZIZ, étudiant en BTS SIO SLAM et développeur d'applications" width="100%" />
 </p>
 
 Étudiant en **BTS SIO SLAM**, je développe surtout en **Python** et en **Kotlin**. J'aime comprendre comment marchent les applis que j'utilise, puis créer les miennes.
