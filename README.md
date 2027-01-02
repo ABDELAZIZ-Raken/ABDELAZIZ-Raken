@@ -53,10 +53,9 @@ def a_propos():
 </a>
 </p>
 
-<p>
-<a href="https://github.com/ABDELAZIZ-Raken/Bot-Discord">
-  <img src="assets/bot-discord-card.svg" alt="Bot Adhan : bot Discord en Python qui donne les horaires de prière et lance l'Adhan en vocal à l'heure exacte" width="100%" />
-</a>
+<p align="center">
+  <a href="https://github.com/ABDELAZIZ-Raken/Bot-Discord"><img src="assets/bot-discord-card.svg" alt="Bot Adhan : bot Discord en Python qui donne les horaires de prière et lance l'Adhan en vocal" width="415" /></a>
+  <a href="https://github.com/ABDELAZIZ-Raken/Angebbat-Bot"><img src="assets/angebbat-card.svg" alt="Angébbat : bot Discord en Python qui sonne les cloches de l'Angélus et prévient avant chaque Chabbat" width="415" /></a>
 </p>
 
 ## Compétences
