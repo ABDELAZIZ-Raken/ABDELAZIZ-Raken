@@ -1,5 +1,5 @@
 <p>
-  <img src="assets/banner.svg" alt="Raken ABDELAZIZ, étudiant en BTS SIO SLAM et développeur d'applications" width="100%" />
+  <img src="assets/banniere-nkr.svg" alt="Raken ABDELAZIZ, étudiant en BTS SIO SLAM et développeur d'applications" width="100%" />
 </p>
 
 <img src="assets/lelouch.gif" align="right" width="28%" alt="Lelouch active son Geass" />
@@ -13,20 +13,20 @@ En dehors du code, c'est jeux vidéo, foot et animes, surtout *Death Note* et *C
 ## Mes projets
 
 <p align="center">
-  <a href="https://github.com/ABDELAZIZ-Raken/NKR-WorkGroup"><picture><source media="(max-width: 600px)" srcset="assets/workgroup-card-mobile.svg" /><img src="assets/workgroup-card.svg" width="100%" alt="NKR WorkGroup : appli Windows, fork non officiel de T3 Code, où Claude code pendant que ChatGPT et Gemini relisent" /></picture></a>
+  <a href="https://github.com/ABDELAZIZ-Raken/NKR-WorkGroup"><picture><source media="(max-width: 600px)" srcset="assets/projet-workgroup-mobile.svg" /><img src="assets/projet-workgroup.svg" width="100%" alt="NKR WorkGroup : appli Windows, fork non officiel de T3 Code, où Claude code pendant que ChatGPT et Gemini relisent" /></picture></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/ABDELAZIZ-Raken/NKR-Converter"><picture><source media="(max-width: 600px)" srcset="assets/nkr-card-mobile.svg" /><img src="assets/nkr-card.svg" width="100%" alt="NKR Converter : appli de bureau en Python qui transforme un lien YouTube ou Spotify en MP3 ou MP4" /></picture></a>
+  <a href="https://github.com/ABDELAZIZ-Raken/NKR-Converter"><picture><source media="(max-width: 600px)" srcset="assets/projet-nkr-mobile.svg" /><img src="assets/projet-nkr.svg" width="100%" alt="NKR Converter : appli de bureau en Python qui transforme un lien YouTube ou Spotify en MP3 ou MP4" /></picture></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/ABDELAZIZ-Raken/ChatBot"><picture><source media="(max-width: 600px)" srcset="assets/chatbot-card-mobile.svg" /><img src="assets/chatbot-card.svg" width="100%" alt="Tunis'IA : chat web en Kotlin et Spring Boot où l'on choisit son IA, Mistral ou Gemini" /></picture></a>
+  <a href="https://github.com/ABDELAZIZ-Raken/ChatBot"><picture><source media="(max-width: 600px)" srcset="assets/projet-chatbot-mobile.svg" /><img src="assets/projet-chatbot.svg" width="100%" alt="Tunis'IA : chat web en Kotlin et Spring Boot où l'on choisit son IA, Mistral ou Gemini" /></picture></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/ABDELAZIZ-Raken/Bot-Discord"><img src="assets/bot-discord-card.svg" width="415" alt="Bot Adhan : bot Discord en Python qui donne les horaires de prière et lance l'Adhan en vocal" /></a>
-  <a href="https://github.com/ABDELAZIZ-Raken/Angebbat-Bot"><img src="assets/angebbat-card.svg" width="415" alt="Angébbat : bot Discord en Python qui sonne les cloches de l'Angélus et prévient avant chaque Chabbat" /></a>
+  <a href="https://github.com/ABDELAZIZ-Raken/Bot-Discord"><img src="assets/projet-bot-discord.svg" width="415" alt="Bot Adhan : bot Discord en Python qui donne les horaires de prière et lance l'Adhan en vocal" /></a>
+  <a href="https://github.com/ABDELAZIZ-Raken/Angebbat-Bot"><img src="assets/projet-angebbat.svg" width="415" alt="Angébbat : bot Discord en Python qui sonne les cloches de l'Angélus et prévient avant chaque Chabbat" /></a>
 </p>
 
 ## En ce moment
